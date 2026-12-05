@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-04T09:10:55+08:00",
-  "upstreamCommit": "8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf",
-  "upstreamUpdatedAt": "2026-10-14T11:59:57Z",
+  "syncedAt": "2026-12-05T15:56:38+08:00",
+  "upstreamCommit": "f86ba45085a51550f11706c74fba949eb14928ab",
+  "upstreamUpdatedAt": "2026-12-04T01:25:08Z",
   "upstreamUrl": "https://github.com/hust-open-atom-club/open-source-deadlines",
   "sourceReports": [
     {
@@ -9,14 +9,14 @@
       "url": "https://codeforces.com/api/contest.list?gym=false",
       "status": "ok",
       "count": 4,
-      "fetchedAt": "2026-12-04T09:10:55+08:00"
+      "fetchedAt": "2026-12-05T15:56:37+08:00"
     },
     {
       "key": "atcoder",
       "url": "https://atcoder.jp/contests/",
       "status": "ok",
       "count": 9,
-      "fetchedAt": "2026-12-04T09:10:55+08:00"
+      "fetchedAt": "2026-12-05T15:56:38+08:00"
     }
   ],
   "items": [
@@ -52,7 +52,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -87,7 +87,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -122,7 +122,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -158,7 +158,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -193,7 +193,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -257,7 +257,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -292,7 +292,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -326,7 +326,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -370,7 +370,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -401,7 +401,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -436,7 +436,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -465,7 +465,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -495,7 +495,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -524,7 +524,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -560,7 +560,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -591,7 +591,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -620,7 +620,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -649,7 +649,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -694,7 +694,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -724,7 +724,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -758,7 +758,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/conferences.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/conferences.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -788,7 +788,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -818,7 +818,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -848,7 +848,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -878,7 +878,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -918,7 +918,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -949,7 +949,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -980,7 +980,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1056,7 +1056,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1088,7 +1088,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1134,7 +1134,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1185,7 +1185,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1240,7 +1240,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1281,7 +1281,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1326,7 +1326,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1382,7 +1382,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1438,7 +1438,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1469,7 +1469,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1501,7 +1501,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1536,7 +1536,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1581,7 +1581,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1612,7 +1612,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1641,7 +1641,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1672,7 +1672,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1702,7 +1702,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1743,7 +1743,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1782,7 +1782,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/competitions.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/competitions.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1834,7 +1834,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1864,7 +1864,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1895,7 +1895,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1926,7 +1926,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1956,7 +1956,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -1987,7 +1987,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2017,7 +2017,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2047,7 +2047,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2093,7 +2093,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2122,7 +2122,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2151,7 +2151,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2182,7 +2182,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2227,7 +2227,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2258,7 +2258,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2288,7 +2288,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2318,7 +2318,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2348,7 +2348,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2378,7 +2378,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2408,7 +2408,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2443,7 +2443,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2473,7 +2473,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2503,7 +2503,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2544,7 +2544,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2574,7 +2574,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2604,7 +2604,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2636,7 +2636,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2666,7 +2666,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2697,7 +2697,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2736,7 +2736,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2785,7 +2785,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2815,7 +2815,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2846,7 +2846,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2876,7 +2876,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2906,7 +2906,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2936,7 +2936,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2966,7 +2966,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -2996,7 +2996,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3026,7 +3026,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3066,7 +3066,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3096,7 +3096,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3125,7 +3125,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3156,7 +3156,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3185,7 +3185,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3215,7 +3215,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3245,7 +3245,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3275,7 +3275,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3306,7 +3306,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3336,7 +3336,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3367,7 +3367,7 @@
         }
       ],
       "sourceName": "Open Source Deadlines 社区收录",
-      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/8f30d66ac6fb99d5064aebb7d3a1f4ed3846a3cf/data/activities.yml",
+      "sourceUrl": "https://github.com/hust-open-atom-club/open-source-deadlines/blob/f86ba45085a51550f11706c74fba949eb14928ab/data/activities.yml",
       "verifiedOn": null,
       "availability": null
     },
@@ -3385,7 +3385,7 @@
       "sourceUrl": "https://codeforces.com/api/contest.list?gym=false",
       "sourceName": "Codeforces 官方 API",
       "sourceKey": "codeforces",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2026-12-14",
       "place": "线上",
@@ -3417,7 +3417,7 @@
       "sourceUrl": "https://codeforces.com/api/contest.list?gym=false",
       "sourceName": "Codeforces 官方 API",
       "sourceKey": "codeforces",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2026-12-08",
       "place": "线上",
@@ -3449,7 +3449,7 @@
       "sourceUrl": "https://codeforces.com/api/contest.list?gym=false",
       "sourceName": "Codeforces 官方 API",
       "sourceKey": "codeforces",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2026-12-08",
       "place": "线上",
@@ -3481,7 +3481,7 @@
       "sourceUrl": "https://codeforces.com/api/contest.list?gym=false",
       "sourceName": "Codeforces 官方 API",
       "sourceKey": "codeforces",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2026-12-05",
       "place": "线上",
@@ -3513,7 +3513,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2026-12-05",
       "place": "线上",
@@ -3545,7 +3545,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2026-12-12",
       "place": "线上",
@@ -3577,7 +3577,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2026-12-13",
       "place": "线上",
@@ -3609,7 +3609,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2026-12-20",
       "place": "线上",
@@ -3641,7 +3641,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2026-12-26",
       "place": "线上",
@@ -3673,7 +3673,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2026-12-27",
       "place": "线上",
@@ -3705,7 +3705,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2027-01-02",
       "place": "线上",
@@ -3737,7 +3737,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2027-01-17",
       "place": "线上",
@@ -3769,7 +3769,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-04",
+      "retrievedOn": "2026-12-05",
       "verifiedOn": null,
       "date": "2027-01-24",
       "place": "线上",
