@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T23:16:52+08:00",
+  "syncedAt": "2026-12-12T22:53:01+08:00",
   "upstreamCommit": "f86ba45085a51550f11706c74fba949eb14928ab",
   "upstreamUpdatedAt": "2026-12-04T01:25:08Z",
   "upstreamUrl": "https://github.com/hust-open-atom-club/open-source-deadlines",
@@ -9,14 +9,14 @@
       "url": "https://codeforces.com/api/contest.list?gym=false",
       "status": "ok",
       "count": 3,
-      "fetchedAt": "2026-12-11T23:16:51+08:00"
+      "fetchedAt": "2026-12-12T22:53:01+08:00"
     },
     {
       "key": "atcoder",
       "url": "https://atcoder.jp/contests/",
       "status": "ok",
-      "count": 11,
-      "fetchedAt": "2026-12-11T23:16:52+08:00"
+      "count": 9,
+      "fetchedAt": "2026-12-12T22:53:01+08:00"
     }
   ],
   "items": [
@@ -3385,7 +3385,7 @@
       "sourceUrl": "https://codeforces.com/api/contest.list?gym=false",
       "sourceName": "Codeforces 官方 API",
       "sourceKey": "codeforces",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2026-12-15",
       "place": "线上",
@@ -3417,7 +3417,7 @@
       "sourceUrl": "https://codeforces.com/api/contest.list?gym=false",
       "sourceName": "Codeforces 官方 API",
       "sourceKey": "codeforces",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2026-12-14",
       "place": "线上",
@@ -3449,7 +3449,7 @@
       "sourceUrl": "https://codeforces.com/api/contest.list?gym=false",
       "sourceName": "Codeforces 官方 API",
       "sourceKey": "codeforces",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2026-12-13",
       "place": "线上",
@@ -3462,70 +3462,6 @@
         },
         {
           "at": "2026-12-13T13:05:00+00:00",
-          "dayOnly": false,
-          "comment": "比赛结束"
-        }
-      ]
-    },
-    {
-      "id": "atcoder-future-contest-2027-final-open",
-      "title": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
-      "description": "AtCoder 官方赛程中的线上编程比赛。时长 6 小时 0 分钟；Rated 范围：-。资格及生成式 AI 使用规则以比赛页面为准。",
-      "category": "competition",
-      "tags": [
-        "算法",
-        "AtCoder",
-        "线上"
-      ],
-      "link": "https://atcoder.jp/contests/future-contest-2027-final-open",
-      "sourceUrl": "https://atcoder.jp/contests/",
-      "sourceName": "AtCoder 官方赛程",
-      "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-11",
-      "verifiedOn": null,
-      "date": "2026-12-12",
-      "place": "线上",
-      "timezone": "Asia/Tokyo",
-      "timeline": [
-        {
-          "at": "2026-12-12T10:30:00+09:00",
-          "dayOnly": false,
-          "comment": "比赛开始"
-        },
-        {
-          "at": "2026-12-12T16:30:00+09:00",
-          "dayOnly": false,
-          "comment": "比赛结束"
-        }
-      ]
-    },
-    {
-      "id": "atcoder-abc488",
-      "title": "AtCoder Beginner Contest 488",
-      "description": "AtCoder 官方赛程中的线上编程比赛。时长 1 小时 40 分钟；Rated 范围：- 1999。资格及生成式 AI 使用规则以比赛页面为准。",
-      "category": "competition",
-      "tags": [
-        "算法",
-        "AtCoder",
-        "线上"
-      ],
-      "link": "https://atcoder.jp/contests/abc488",
-      "sourceUrl": "https://atcoder.jp/contests/",
-      "sourceName": "AtCoder 官方赛程",
-      "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-11",
-      "verifiedOn": null,
-      "date": "2026-12-12",
-      "place": "线上",
-      "timezone": "Asia/Tokyo",
-      "timeline": [
-        {
-          "at": "2026-12-12T21:00:00+09:00",
-          "dayOnly": false,
-          "comment": "比赛开始"
-        },
-        {
-          "at": "2026-12-12T22:40:00+09:00",
           "dayOnly": false,
           "comment": "比赛结束"
         }
@@ -3545,7 +3481,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2026-12-13",
       "place": "线上",
@@ -3577,7 +3513,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2026-12-20",
       "place": "线上",
@@ -3609,7 +3545,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2026-12-26",
       "place": "线上",
@@ -3641,7 +3577,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2026-12-26",
       "place": "线上",
@@ -3673,7 +3609,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2026-12-27",
       "place": "线上",
@@ -3705,7 +3641,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2027-01-02",
       "place": "线上",
@@ -3737,7 +3673,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2027-01-10",
       "place": "线上",
@@ -3769,7 +3705,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2027-01-17",
       "place": "线上",
@@ -3801,7 +3737,7 @@
       "sourceUrl": "https://atcoder.jp/contests/",
       "sourceName": "AtCoder 官方赛程",
       "sourceKey": "atcoder",
-      "retrievedOn": "2026-12-11",
+      "retrievedOn": "2026-12-12",
       "verifiedOn": null,
       "date": "2027-01-24",
       "place": "线上",
