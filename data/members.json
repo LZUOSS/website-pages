@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://api.github.com/orgs/LZUOSS/public_members?per_page=100",
-  "syncedAt": "2026-10-16T22:30:47+08:00",
+  "syncedAt": "2026-12-14T16:30:39+08:00",
   "members": [
     {
       "login": "Degeneracy-Evil",
@@ -24,12 +24,24 @@
       "login": "lexiaox",
       "profileUrl": "https://github.com/lexiaox",
       "avatar": "assets/members/lexiaox.jpg",
-      "source": "community_addition"
+      "source": "github_public"
+    },
+    {
+      "login": "LYCaikano",
+      "profileUrl": "https://github.com/LYCaikano",
+      "avatar": "assets/members/LYCaikano.jpg",
+      "source": "github_public"
     },
     {
       "login": "lyscf",
       "profileUrl": "https://github.com/lyscf",
       "avatar": "assets/members/lyscf.jpg",
+      "source": "github_public"
+    },
+    {
+      "login": "NaNExist",
+      "profileUrl": "https://github.com/NaNExist",
+      "avatar": "assets/members/NaNExist.jpg",
       "source": "github_public"
     },
     {
@@ -60,6 +72,12 @@
       "login": "royenheart",
       "profileUrl": "https://github.com/royenheart",
       "avatar": "assets/members/royenheart.png",
+      "source": "github_public"
+    },
+    {
+      "login": "Satsuki-Rin",
+      "profileUrl": "https://github.com/Satsuki-Rin",
+      "avatar": "assets/members/Satsuki-Rin.png",
       "source": "github_public"
     },
     {

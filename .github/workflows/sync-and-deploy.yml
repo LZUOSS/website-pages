@@ -1,28 +1,30 @@
-name: Sync events and publish website
+name: Sync data and publish website
 on:
   schedule:
-    - cron: '17 0 * * *'
+    # Weekly off-peak UTC slot (Sun 19:23 UTC = Mon 03:23 UTC+8) to avoid 00:xx UTC scheduler backlog.
+    - cron: '23 19 * * 0'
   workflow_dispatch:
   push:
     branches: [main]
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 concurrency:
   group: pages-publish
   cancel-in-progress: false
 jobs:
-  sync-and-deploy:
+  sync-and-build:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy_first.outputs.page_url || steps.deploy_second.outputs.page_url || steps.deploy_final.outputs.page_url }}
+    permissions:
+      contents: write
+      pages: write
     steps:
       - uses: actions/checkout@v6
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -31,20 +33,46 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/sync-events.py
+      - name: Sync member data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/sync-members.py --allow-stale
       - name: Commit data
         run: |
-          git add data/events.json
+          git add -- data/events.json data/members.json index.html assets/members
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Update competition and conference data'
+            if git diff --cached --quiet -- data/members.json index.html assets/members; then
+              git commit -m 'Update competition and conference data'
+            elif git diff --cached --quiet -- data/events.json; then
+              git commit -m 'Update public member wall'
+            else
+              git commit -m 'Update event and member data'
+            fi
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+      - name: Stage site files
+        run: |
+          rm -rf "$RUNNER_TEMP/pages-site"
+          mkdir -p "$RUNNER_TEMP/pages-site"
+          tar --exclude='./.git' --exclude='./.github' --exclude='./scripts' -cf - . | tar -xf - -C "$RUNNER_TEMP/pages-site"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: ${{ runner.temp }}/pages-site
+  deploy:
+    needs: sync-and-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy_first.outputs.page_url || steps.deploy_second.outputs.page_url || steps.deploy_final.outputs.page_url }}
+    steps:
       # Retry deployment only; never re-upload the Pages artifact in the same run.
       - name: Publish website (attempt 1)
         id: deploy_first
